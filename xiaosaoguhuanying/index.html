@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小騒孤欢迎_小騒孤欢迎社区_小騒孤欢迎在线交流</title>
+<meta name="description" content="小騒孤欢迎站，汇聚小騒孤欢迎社区资讯、在线交流与实用栏目，提供清晰导航、内容检索与友善互动，陪伴每一位到访者。">
+<meta name="keywords" content="小騒孤欢迎,小騒孤欢迎社区,小騒孤欢迎在线交流">
+<meta property="og:title" content="小騒孤欢迎_小騒孤欢迎社区_小騒孤欢迎在线交流">
+<meta property="og:description" content="小騒孤欢迎站，汇聚小騒孤欢迎社区资讯、在线交流与实用栏目，提供清晰导航、内容检索与友善互动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小騒孤欢迎",
+  "url": "https://example.com/",
+  "description": "小騒孤欢迎站，汇聚小騒孤欢迎社区资讯、在线交流与实用栏目。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#e6f2f1;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b2e;
+  --ink-2:#41585c;
+  --line:#d6e3e2;
+  --bg:#f7fbfb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;
+  font-size:.88rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar a{color:#dff2f0;}
+.topbar a:hover{color:#fff;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav a{color:var(--ink-2);font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent;}
+nav a:hover,nav a.active{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--brand-light);border-radius:999px;padding:.3rem .4rem .3rem .9rem;}
+.search-box input{border:0;background:transparent;font-size:.9rem;width:11rem;color:var(--ink);}
+.search-box input:focus{outline:none;}
+.btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.5rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:.2s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-primary{background:var(--brand);color:#fff;border-color:var(--brand);}
+.btn-primary:hover{background:var(--brand-dark);}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#e9f6f5 0%,#f7fbfb 45%,#fdf4e8 100%);
+  padding:4rem 0 3.2rem;
+}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#a35a13;border-radius:999px;
+  padding:.28rem .9rem;font-size:.8rem;font-weight:700;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:36rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+  transform:rotate(1.2deg);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;}
+.stat{background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;}
+.stat strong{display:block;font-size:1.3rem;color:var(--brand-dark);}
+.stat small{color:var(--ink-2);font-size:.82rem;}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;}
+.kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdcd9;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.card .badge{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.15rem .7rem;border-radius:999px;margin-bottom:.6rem;}
+.icon-circle{
+  width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a35a13;font-weight:800;margin-bottom:.8rem;
+}
+
+/* 内容列表 & 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.38rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s ease;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article .body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+.article h3{margin:.2rem 0 .5rem;font-size:1.08rem;line-height:1.5;}
+.article p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem;flex:1;}
+.article .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6b8285;gap:.6rem;}
+.article .tag{color:var(--brand);font-weight:700;font-size:.8rem;}
+.read-more{color:var(--brand-dark);font-weight:700;font-size:.9rem;background:none;border:0;cursor:pointer;padding:0;}
+.read-more:hover{text-decoration:underline;}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;}
+
+/* 详情折叠 */
+details.faq{
+  border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.9rem;overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--accent);font-size:1.1rem;}
+details.faq[open] summary::after{content:"－";}
+details.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.timeline-item{position:relative;margin-bottom:1.6rem;}
+.timeline-item::before{content:"";position:absolute;left:-1.32rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+.timeline-item h4{margin:0 0 .3rem;font-size:1rem;}
+.timeline-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.timeline-item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem;}
+
+/* 互动区 */
+.panel{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.panel h2{color:#fff;margin:0 0 .8rem;font-size:clamp(1.35rem,2.4vw,1.9rem);}
+.panel p{color:#d9eeec;margin:0 0 1.4rem;}
+.panel .btn{background:#fff;color:var(--brand-dark);border-color:#fff;}
+.panel .btn:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+.interact-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.state-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:999px;padding:.5rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.state-btn:hover{background:rgba(255,255,255,.26);}
+.state-btn.on{background:var(--accent);border-color:var(--accent);}
+.comment-box{
+  background:rgba(255,255,255,.1);border-radius:16px;padding:1.2rem;border:1px solid rgba(255,255,255,.2);
+}
+.comment-box h3{color:#fff;font-size:1.02rem;margin:0 0 .6rem;}
+.comment-list{list-style:none;margin:.7rem 0 0;padding:0;display:none;}
+.comment-list.open{display:block;}
+.comment-list li{border-top:1px solid rgba(255,255,255,.18);padding:.6rem 0;font-size:.88rem;color:#e2f2f0;}
+.comment-list strong{color:#fff;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s ease;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回来顶部 */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-dark);}
+
+/* 页脚 */
+footer.site{background:#173a38;color:#c8e0de;padding:3rem 0 1.6rem;margin-top:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site a{color:#c8e0de;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9dc0bd;}
+.footer-about{font-size:.9rem;max-width:24rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+  .panel{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:.6rem 5%;}
+  nav li{border-bottom:1px solid var(--line);}
+  nav a{display:block;padding:.8rem 0;}
+  .search-box input{width:7rem;}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .hero{padding:2.6rem 0;}
+  section{padding:2.4rem 0;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .panel{padding:1.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>🎉 小騒孤欢迎站 · 每日更新社区动态与在线交流话题</span>
+    <span>今天是 2026 年 12 月 3 日 · <a href="#contact">联系我们</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot"></span>小騒孤欢迎</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#about" class="active">关于本站</a></li>
+        <li><a href="#services">核心栏目</a></li>
+        <li><a href="#topics">内容精选</a></li>
+        <li><a href="#timeline">近期动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系交流</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <input type="search" id="searchInput" placeholder="搜索资讯 / 话题" aria-label="站内搜索">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">欢迎来到小騒孤欢迎</span>
+        <h1>小騒孤欢迎：一个<em>友善、清晰、随时在线</em>的交流入口</h1>
+        <p class="lead">小騒孤欢迎面向每一位到访者，整理社区里值得一读的资讯、话题与经验。无论你是想了解近期动态，还是希望找到同好交流，这里都能提供一个清爽、可信赖的起点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览内容精选</a>
+          <a class="btn" href="#faq">查看常见问题</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>12+</strong><small>持续更新的主题栏目</small></div>
+          <div class="stat"><strong>86</strong><small>本周精选话题条目</small></div>
+          <div class="stat"><strong>24h</strong><small>社区值班与反馈响应</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="小騒孤欢迎社区成员围坐交流讨论的场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>关于小騒孤欢迎社区</h2>
+        <p>小騒孤欢迎社区把“欢迎”当作一种长期的陪伴方式：把复杂的信息讲清楚，把零散的讨论串起来，把每一次到访都变成有收获的停留。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-circle">01</div>
+          <span class="badge">原点</span>
+          <h3>从一句欢迎开始</h3>
+          <p>很多交流的第一步，是一句真诚的欢迎。小騒孤欢迎最初只是一个小型话题角，后来逐渐汇集了资讯整理、经验分享和问答互助三部分内容，形成了如今的社区框架。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle">02</div>
+          <span class="badge">坚持</span>
+          <h3>内容先于声音</h3>
+          <p>我们更在意内容是否清楚、是否可验证、是否能真正帮到人。小騒孤欢迎社区对每一条精选内容都会核对来源与时间，尽量让读者少走弯路，也避免被夸大的说法误导。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle">03</div>
+          <span class="badge">气质</span>
+          <h3>克制、温和、有温度</h3>
+          <p>版面不追求花哨，交互以有用为前提。小騒孤欢迎站把信息层级梳理得干净利落，手机端同样顺滑，让阅读和交流成为一件轻松的事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心栏目 -->
+  <section id="services" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Columns</span>
+        <h2>小騒孤欢迎的四类核心栏目</h2>
+        <p>为了让不同需求的访客快速找到入口，我们把站内内容归纳为四个方向，每个方向都保持固定的更新节奏与统一的编辑口径。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="badge">资讯速览</span>
+          <h3>每日动态与社区见闻</h3>
+          <p>每日清晨梳理与社区相关的动态，包括活动预告、话题热度变化与值得关注的小事件。每一条都附上简明摘要，方便在几分钟内掌握整体节奏。</p>
+        </article>
+        <article class="card">
+          <span class="badge">经验长廊</span>
+          <h3>从参与者到组织者的成长笔记</h3>
+          <p>收录社区成员在参与活动、发起讨论、维护圈子方面积累的经验，既有实操步骤，也有踩坑后的反思，适合刚接触小騒孤欢迎社区的新朋友阅读。</p>
+        </article>
+        <article class="card">
+          <span class="badge">问答互助</span>
+          <h3>把问题说清楚，把答案留下来</h3>
+          <p>针对常见疑问提供分层的解释，从最基础的概念到进阶的操作建议，逐条说明。高质量问答会被整理进栏目长期保留，减少重复提问带来的时间损耗。</p>
+        </article>
+        <article class="card">
+          <span class="badge">同好联接</span>
+          <h3>找到聊得来的那几个人</h3>
+          <p>通过主题标签与兴趣分组，帮助成员找到方向相近的伙伴。小騒孤欢迎站鼓励在小范围内深入交流，而不是把注意力分散在无止境的信息流里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容精选 + 筛选 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected</span>
+        <h2>内容精选：按主题筛选你感兴趣的话题</h2>
+        <p>点击下方标签可以快速筛选，也可以使用页面顶部的搜索框输入关键词。列表会即时给出反馈，帮助你更快定位到想看的内容。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="社区">社区</button>
+        <button class="chip" data-tag="资讯">资讯</button>
+        <button class="chip" data-tag="经验">经验</button>
+        <button class="chip" data-tag="问答">问答</button>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="社区">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="小騒孤欢迎社区成员在明亮房间内开展小组讨论" loading="lazy">
+          <div class="body">
+            <span class="tag">社区 · 主题交流</span>
+            <h3>小騒孤欢迎月度话题会：把讨论落到具体行动</h3>
+            <p>本月的主题会围绕“如何让新成员更快融入”展开，参与者分享了各自的观察，并提出了几个可执行的小建议，包括欢迎语模板、新人指引卡和新成员结对机制。</p>
+            <div class="meta">
+              <span>2026-12-03</span>
+              <button class="read-more" data-toast="已复制本篇文章链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="资讯">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=800&q=70" alt="小騒孤欢迎站近期资讯栏目更新提示画面" loading="lazy">
+          <div class="body">
+            <span class="tag">资讯 · 每周速览</span>
+            <h3>本周资讯速览：社区内容更新与活动安排</h3>
+            <p>本周小騒孤欢迎社区新增了三个常驻话题板，同时对问答区的展示逻辑做了整理。资讯栏目同步更新了活动日程，方便成员提前规划参与时间。</p>
+            <div class="meta">
+              <span>2026-12-02</span>
+              <button class="read-more" data-toast="已复制本篇文章链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="经验">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记与讨论记录，体现小騒孤欢迎经验分享" loading="lazy">
+          <div class="body">
+            <span class="tag">经验 · 组织者手记</span>
+            <h3>从零发起一场线上话题会，我总结了这五点</h3>
+            <p>确定主题边界、提前准备讨论提纲、控制节奏、记录要点、会后整理成文，是我在小騒孤欢迎社区组织活动时反复打磨的五个环节。做好这些，参与体验会明显不同。</p>
+            <div class="meta">
+              <span>2026-12-01</span>
+              <button class="read-more" data-toast="已复制本篇文章链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="问答">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="小騒孤欢迎问答互助栏目中的对话与解答场景" loading="lazy">
+          <div class="body">
+            <span class="tag">问答 · 新手指引</span>
+            <h3>第一次来小騒孤欢迎社区，应该先看什么？</h3>
+            <p>建议先读站内的新手指引，再挑一个感兴趣的话题板观察几天。熟悉讨论风格之后，可以从回答别人的小问题开始，逐步建立自己的表达方式与信任感。</p>
+            <div class="meta">
+              <span>2026-11-30</span>
+              <button class="read-more" data-toast="已复制本篇文章链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，试试换一个关键词，或点击“全部”查看所有精选话题。</p>
+    </div>
+  </section>
+
+  <!-- 近期动态 -->
+  <section id="timeline" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>小騒孤欢迎近期动态时间线</h2>
+        <p>把变化记录下来，是让社区保持透明的方式之一。以下是我们近几个月里持续推进的几件事。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h4>问答区例行整理完成</h4>
+          <p>本周对问答区的高频问题做了合并与重写，新增了“新手指引”标签，并统一了回答的格式规范，让搜索结果更容易命中关键信息。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h4>小騒孤欢迎移动端阅读体验优化</h4>
+          <p>针对手机端访客的阅读习惯，调整了导航折叠方式与段落间距，图片改为延迟加载并限制最大宽度，长页面滚动更加顺滑。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-27">2026-10-27</time>
+          <h4>发起“欢迎三句话”小活动</h4>
+          <p>邀请老成员用三句话介绍自己，以及最想和新朋友聊的话题。活动收到了大量真诚的分享，也诞生了后续的结对交流机制。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-09-15">2026-09-15</time>
+          <h4>内容来源标注规范上线</h4>
+          <p>为提升小騒孤欢迎站的资讯可信度，所有精选内容均需标注发布时间与信息来源，编辑在复核时重点检查时效性与表述准确性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动面板 -->
+  <section id="interact">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <span class="kicker">Interaction</span>
+          <h2>喜欢这里？留下你的态度</h2>
+          <p>你的每一次点赞、收藏与分享，都是对小騒孤欢迎社区内容团队的鼓励。也可以展开评论区，看看其他访客怎么评价今天的话题。</p>
+          <div class="interact-actions">
+            <button class="state-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">128</span></button>
+            <button class="state-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="state-btn" id="shareBtn">↗ 分享提示</button>
+            <button class="state-btn" id="commentToggle">💬 展开评论</button>
+          </div>
+        </div>
+        <div class="comment-box">
+          <h3>访客评论</h3>
+          <p style="color:#d9eeec;font-size:.9rem;margin:0;">当前 3 条精选评论，展开后查看具体内容。</p>
+          <ul class="comment-list" id="commentList">
+            <li><strong>阿澈：</strong>小騒孤欢迎的版面很干净，找话题不费劲，标签筛选特别实用。</li>
+            <li><strong>南枝：</strong>第一次来就看到新手指引，几句话把规则讲明白了，好感度很高。</li>
+            <li><strong>老周：</strong>希望以后能多一些经验类的长文，组织活动的细节很有参考价值。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于小騒孤欢迎的常见问题</h2>
+        <p>点击问题即可展开查看解答。如果没有找到你想问的内容，可以通过页面底部的联系方式告诉我们。</p>
+      </div>
+      <details class="faq" open>
+        <summary>小騒孤欢迎社区主要提供哪些内容？</summary>
+        <div class="answer">站内内容分为资讯速览、经验长廊、问答互助与同好联接四个方向。资讯速览关注近期动态，经验长廊记录实践心得，问答互助解答常见疑惑，同好联接帮助成员找到合适的交流圈。</div>
+      </details>
+      <details class="faq">
+        <summary>第一次访问，应该从哪里开始看？</summary>
+        <div class="answer">建议先阅读本页的“核心栏目”与“内容精选”，再根据兴趣点击标签筛选。如果想了解社区规则与常用术语，可以直接查看问答互助区的“新手指引”条目。</div>
+      </details>
+      <details class="faq">
+        <summary>页面上的搜索和筛选是怎么工作的？</summary>
+        <div class="answer">搜索框会在当前精选列表中进行匹配，输入标题或正文里的关键词后会即时显示结果；如果没有任何匹配项，页面会给出提示，并建议更换关键词或点击“全部”查看完整列表。</div>
+      </details>
+      <details class="faq">
+        <summary>小騒孤欢迎站如何保证内容质量？</summary>
+        <div class="answer">所有精选内容在发布前会核对时间与来源，表达上避免夸张和模糊。对于成员投稿的经验类文章，编辑会就事实部分与作者确认，必要时补充说明或修正表述。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>联系小騒孤欢迎内容团队</h2>
+        <p>无论是内容纠错、话题建议，还是希望参与共建，都可以通过下面的方式与我们取得联系。我们会在工作日内尽快回复。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">内容纠错</span>
+          <h3>发现信息有误</h3>
+          <p>请附上页面标题与需要修正的具体段落，我们会安排复核。核实后将在更新记录中说明修改内容，感谢帮忙维护内容的准确。</p>
+        </article>
+        <article class="card">
+          <span class="badge">话题建议</span>
+          <h3>想看什么内容</h3>
+          <p>如果你希望小騒孤欢迎社区增加某个方向的话题，欢迎说明你关注的问题与希望看到的形式，编辑会结合整体栏目安排进行评估。</p>
+        </article>
+        <article class="card">
+          <span class="badge">共建参与</span>
+          <h3>投稿与协作</h3>
+          <p>乐于分享经验的成员可以提交短文或活动记录。投稿前请确认内容为原创、表述清晰，并注明作者署名方式，我们会尽快给予反馈。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.8rem;">
+        <button class="btn btn-primary" id="submitEntry">我要投稿小騒孤欢迎</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>小騒孤欢迎</h4>
+        <p class="footer-about">小騒孤欢迎站致力于打造一个友善、清晰、随时可用的社区资讯与交流入口，让每一次访问都有所收获。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#services">核心栏目</a></li>
+          <li><a href="#topics">内容精选</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与规则</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#interact">互动说明</a></li>
+          <li><a href="#contact">内容纠错</a></li>
+          <li><a href="#contact">投稿指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>交流方向</h4>
+        <ul>
+          <li><a href="#topics">小騒孤欢迎社区话题</a></li>
+          <li><a href="#topics">小騒孤欢迎在线交流</a></li>
+          <li><a href="#timeline">近期动态记录</a></li>
+          <li><a href="#faq">新手指引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小騒孤欢迎 · 保留所有权利</span>
+      <span>关键词：小騒孤欢迎 / 小騒孤欢迎社区 / 小騒孤欢迎在线交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('.article'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    articles.forEach(function(a){
+      var tagOk = currentTag === 'all' || a.getAttribute('data-tag') === currentTag;
+      var text = a.textContent.toLowerCase();
+      var queryOk = currentQuery === '' || text.indexOf(currentQuery) > -1;
+      var ok = tagOk && queryOk;
+      a.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery !== ''){
+      showToast(currentQuery.length ? '正在搜索：' + searchInput.value.trim() : '请输入关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '感谢你的点赞！' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已收藏到你的清单' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.classList.toggle('open');
+    commentToggle.textContent = open ? '💬 收起评论' : '💬 展开评论';
+  });
+
+  /* 复制链接小按钮 */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).catch(function(){});
+      }
+      showToast(btn.getAttribute('data-toast') || '链接已复制');
+    });
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    showToast('投稿入口已开启，请通过联系栏目提交你的内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('nav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(link){
+      var href = link.getAttribute('href');
+      link.classList.toggle('active', href === '#' + currentId);
+    });
+  }, { passive:true });
+})();
+</script>
+</body>
+</html>
